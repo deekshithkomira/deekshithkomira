@@ -38,7 +38,6 @@ I'm a **Data Management Consultant at Deloitte** in Boston. I write the data sta
 - Helped migrate clients from their **legacy systems to new ones**: mapped and validated the data being moved, and traced differences back to the source.
 - Wrote user stories, tracked defects until they were fixed, and wrote user guides and process flow diagrams.
 - Analyzed and reconciled investment data for multiple clients with **NeoXam, Bloomberg AIM and Eagle PACE**.
-- Worked on hospital billing, claims and health record data in **Epic**, under HIPAA rules.
 - Verified pharmaceutical manufacturing and scientific data under GMP and ALCOA+.
 - Gathered requirements, wrote acceptance criteria and supported user acceptance testing (UAT).
 - Delivered **RAG** tools with LLMs and LangChain that cut manual research.
