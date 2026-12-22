@@ -19,17 +19,34 @@ I'm a **Data Management Consultant at Deloitte** in Boston. I write the data sta
 | Role | Organization | When |
 |---|---|---|
 | **Data Management Consultant** | Deloitte · Boston, MA | Sep 2026 – Present |
-| **AI Data Analyst Associate** | Deloitte | Jun 2025 – Present |
+| **AI Data Analyst Associate** | Deloitte | Jun 2025 – Sep 2026 |
 | **Graduate Course Assistant** | Tufts University · Medford, MA | Sep 2024 – Sep 2025 |
 | **Data Analytics Co-op** | Apps Associates · Acton, MA | Jun 2024 – Nov 2024 |
 | **Data Science Intern** | Johnson & Johnson Innovative Medicine · New Brunswick, NJ | Apr 2024 – Jun 2024 |
 | **Research Study Assistant** | NIT Warangal | Apr 2023 – Jun 2023 |
 | **Data Analyst Intern** | Tata Elxsi · Pune, India | Apr 2022 – Sep 2022 |
 
+**At Deloitte, as a Data Management Consultant**
+
+- Automated reconciliation pipelines with **PySpark**, from operational database to data lake and warehouse.
+- Scheduled ETL with **Apache Airflow** and monitored it with **Datadog**.
+- Validate data across **7+ source systems**, trace discrepancies to root cause, and document lineage, definitions and validation rules.
+- Turn business and data requirements into definitions and standards.
+
+**At Deloitte, as an AI Data Analyst Associate**
+
+- Helped migrate clients from their **legacy systems to new ones**: mapped and validated the data being moved, and traced differences back to the source.
+- Wrote user stories, tracked defects until they were fixed, and wrote user guides and process flow diagrams.
+- Analyzed and reconciled investment data for multiple clients with **NeoXam, Bloomberg AIM and Eagle PACE**.
+- Worked on hospital billing, claims and health record data in **Epic**, under HIPAA rules.
+- Verified pharmaceutical manufacturing and scientific data under GMP and ALCOA+.
+- Gathered requirements, wrote acceptance criteria and supported user acceptance testing (UAT).
+- Delivered **RAG** tools with LLMs and LangChain that cut manual research.
+
 A few results I'm glad to put my name on:
 
 - Automated recurring ETL and data quality checks in Python and SQL at Deloitte, **saving 10+ hours of manual work each week**.
-- Built and maintained **10+ Power BI dashboards** behind recurring sales, revenue, cost and margin reporting, **used by 50+ people**.
+- Built and maintained **20+ recurring Power BI dashboards** at Deloitte, **used by 50+ people**.
 - Reconciled the City of Boston's **$4.94 billion FY27 budget** (917 line items) to the published totals **within $0.15** in every year, after finding an unlabeled grand-total row that doubled every figure.
 - Built a **RAG analytics agent** (LangChain, Weaviate) at J&J so non-technical teams could query clinical data in plain English; **one of 14 interns chosen from 85** to present it.
 - Taught **50+ graduate students** Python, SQL and statistics, and reviewed **100+ analytical projects** at Tufts.
@@ -52,9 +69,11 @@ A few results I'm glad to put my name on:
 
 ### Tools I use
 
-**Data:** SQL (T-SQL, SQL Server, Oracle SQL, PostgreSQL) · Python (pandas, NumPy, scikit-learn) · ETL · data modeling · data quality and governance
+**Data:** SQL (T-SQL, SQL Server, MySQL, Oracle SQL, PostgreSQL) · Python (pandas, NumPy, scikit-learn) · ETL · data modeling · data quality and governance
 
 **Reporting:** Power BI (DAX, Power Query) · Excel (pivot tables, VBA) · KPI dashboards
+
+**Pipelines and cloud:** PySpark · Apache Airflow · Datadog · Snowflake · AWS Lambda
 
 **Platforms:** Oracle Fusion · Oracle Cloud Infrastructure · Git and GitHub · Jupyter
 
