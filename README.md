@@ -68,7 +68,7 @@ A few results I'm glad to put my name on:
 
 ### Tools I use
 
-**Data:** SQL (T-SQL, SQL Server, MySQL, Oracle SQL, PostgreSQL) · Python (pandas, NumPy, scikit-learn) · ETL · data modeling · data quality and governance
+**Data:** SQL (PostgreSQL, SQL Server, MySQL, Oracle SQL) · Python (pandas, NumPy, scikit-learn) · ETL · data modeling · data quality and governance
 
 **Reporting:** Power BI (DAX, Power Query) · Excel (pivot tables, VBA) · KPI dashboards
 
